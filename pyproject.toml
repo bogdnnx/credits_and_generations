@@ -1,0 +1,20 @@
+[project]
+name = "test-project"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.165.2",
+    "greenlet",
+    "httpx>=0.29.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pytest-asyncio>=1.5.0",
+    "sqlalchemy>=2.1.10",
+    "asyncpg>=0.30.0",
+    "uvicorn>=0.55.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]

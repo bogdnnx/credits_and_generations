@@ -1,0 +1,1 @@
+CREATE DATABASE credits_test;
